@@ -1,0 +1,25 @@
+.iv-empty { text-align: center; color: #94a3b8; font-size: 14px; padding: 40px; }
+
+.iv-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.iv-header h4 { font-size: 15px; font-weight: 700; color: #0f172a; }
+
+.iv-copy-btn { padding: 5px 12px; font-size: 12px; font-weight: 600; background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 6px; color: #475569; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+.iv-copy-btn:hover { border-color: #2563eb; color: #2563eb; }
+.iv-copy-sm { padding: 3px 8px; font-size: 11px; flex-shrink: 0; }
+
+.iv-content { padding: 20px 24px; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; font-size: 14px; line-height: 1.9; color: #14532d; white-space: pre-wrap; margin-bottom: 8px; }
+.iv-note { font-size: 12px; color: #94a3b8; margin-bottom: 24px; }
+
+.iv-rewrites { margin-top: 8px; }
+.iv-rewrites h4 { font-size: 15px; font-weight: 700; color: #0f172a; margin-bottom: 12px; }
+
+.iv-rewrite-card { padding: 14px 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 10px; }
+
+.iv-rewrite-row { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 4px; }
+.iv-rewrite-label { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; flex-shrink: 0; margin-top: 2px; }
+.iv-rewrite-label.bad { background: #fee2e2; color: #991b1b; }
+.iv-rewrite-label.good { background: #d1fae5; color: #065f46; }
+.iv-rewrite-text { font-size: 13px; color: #334155; line-height: 1.6; }
+.iv-rewrite-good { color: #065f46; font-weight: 500; }
+
+.iv-rewrite-reason { margin-top: 6px; font-size: 12px; color: #64748b; font-style: italic; padding-left: 48px; }

@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:/Users/aaaab/Desktop/基于 DeepSeek API 的专业报告智能分析网页设计/server\" \"c:/Users/aaaab/Desktop/基于 DeepSeek API 的专业报告智能分析网页设计/src/components\" \"c:/Users/aaaab/Desktop/基于 DeepSeek API 的专业报告智能分析网页设计/public\")",
+      "Bash(npm install *)",
+      "Bash(timeout 8 node server/index.js)",
+      "Bash(npx vite *)",
+      "Bash(node -e ' *)",
+      "Bash(npm run *)",
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(curl -s http://localhost:3001/api/health)",
+      "Bash(npm start *)",
+      "Bash(curl -s http://localhost:3000/api/health)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(curl -s -X POST http://localhost:3000/api/analyze -H \"Content-Type: application/json\" -d \"{\\\\\"reportText\\\\\":\\\\\"专业导论课程学习报告。本学期学习了计算机科学导论课程，对专业有了基本认识。课程内容涵盖了算法、数据结构、操作系统、计算机网络等多个核心领域，让我对计算机科学这个专业有了全面的了解。\\\\\"}\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\aaaab\\Desktop\\基于 DeepSeek API 的专业报告智能分析网页设计"
+    ]
+  }
+}

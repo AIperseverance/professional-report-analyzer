@@ -1,0 +1,126 @@
+.empty-state-card {
+  min-height: 720px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  padding: 40px;
+}
+
+.es-inner {
+  text-align: center;
+  max-width: 520px;
+}
+
+.es-illustration-wrap {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 24px;
+}
+
+.es-illustration {
+  font-size: 72px;
+  position: relative;
+  z-index: 1;
+}
+
+.es-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, rgba(37,99,235,0.08) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.es-inner h3 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 14px;
+}
+
+.es-inner p {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.es-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.es-tags span {
+  padding: 7px 16px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  transition: all 0.15s;
+}
+
+.es-tags span:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+  background: #eff4ff;
+}
+
+.es-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.es-flow-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.es-flow-num {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.es-flow-label {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.es-flow-arrow {
+  font-size: 18px;
+  color: #cbd5e1;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 640px) {
+  .empty-state-card {
+    min-height: 500px;
+    padding: 24px;
+  }
+  .es-illustration { font-size: 52px; }
+}

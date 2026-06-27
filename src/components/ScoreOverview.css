@@ -1,0 +1,21 @@
+.so-wrapper { display: flex; flex-direction: column; gap: 28px; }
+.so-top { display: flex; gap: 32px; align-items: center; }
+
+.so-ring-wrap { display: flex; flex-direction: column; align-items: center; gap: 10px; flex-shrink: 0; }
+
+.so-level-badge {
+  font-size: 14px; font-weight: 700;
+  padding: 5px 18px; border-radius: 20px; border: 1.5px solid;
+}
+
+.so-summary { flex: 1; }
+.so-summary h4 { font-size: 19px; font-weight: 700; color: #0f172a; margin-bottom: 10px; }
+.so-summary p { font-size: 14px; color: #475569; line-height: 1.8; }
+
+.so-strengths { background: #f8fafc; border-radius: 10px; padding: 20px 22px; border: 1px solid #e2e8f0; }
+.so-strengths h4 { font-size: 15px; font-weight: 700; color: #0f172a; margin-bottom: 12px; }
+.so-strengths ul { list-style: none; padding: 0; }
+.so-strengths li { position: relative; padding: 7px 0 7px 24px; font-size: 13px; color: #334155; line-height: 1.6; }
+.so-strengths li::before { content: ''; position: absolute; left: 0; top: 13px; width: 8px; height: 8px; background: #10b981; border-radius: 50%; }
+
+@media (max-width: 640px) { .so-top { flex-direction: column; text-align: center; } }

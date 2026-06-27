@@ -1,0 +1,25 @@
+.sc-empty { text-align: center; color: #94a3b8; font-size: 14px; padding: 40px; }
+
+.sc-grid { display: flex; flex-direction: column; gap: 8px; }
+
+.sc-item {
+  padding: 14px 16px; border-radius: 8px; border: 1px solid #e2e8f0; background: #fff; transition: box-shadow 0.15s;
+}
+
+.sc-item:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+.sc-item.sc-missing { border-left: 3px solid #dc2626; background: #fef2f2; }
+.sc-item.sc-weak { border-left: 3px solid #d97706; background: #fffbeb; }
+.sc-item.sc-ok { border-left: 3px solid #059669; }
+
+.sc-item-header { display: flex; align-items: center; gap: 10px; }
+
+.sc-status-icon {
+  width: 24px; height: 24px; border-radius: 50%; font-size: 12px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+
+.sc-item-name { font-size: 14px; font-weight: 600; color: #0f172a; flex: 1; }
+
+.sc-status-tag { font-size: 11px; font-weight: 700; padding: 2px 10px; border-radius: 10px; }
+
+.sc-comment { margin-top: 8px; margin-left: 34px; font-size: 12px; color: #64748b; line-height: 1.6; }

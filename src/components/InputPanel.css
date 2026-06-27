@@ -1,0 +1,73 @@
+.input-panel { background: #fff; border-radius: 12px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); border: 1px solid #e2e8f0; }
+
+.ip-section { margin-bottom: 18px; }
+.ip-section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 12px; }
+.ip-section-header h3 { font-size: 15px; font-weight: 700; color: #0f172a; white-space: nowrap; }
+.ip-label { display: block; font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 8px; }
+
+/* 输入模式切换 */
+.ip-mode-toggle { display: flex; border: 1.5px solid #e2e8f0; border-radius: 8px; overflow: hidden; margin-bottom: 14px; }
+.ip-mode-toggle-btn { flex: 1; padding: 8px 14px; font-size: 13px; font-weight: 600; background: #f8fafc; color: #64748b; border: none; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+.ip-mode-toggle-btn:not(:last-child) { border-right: 1.5px solid #e2e8f0; }
+.ip-mode-toggle-btn:hover { background: #eff4ff; color: #2563eb; }
+.ip-mode-toggle-btn.active { background: #2563eb; color: #fff; }
+.ip-mode-toggle-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* 文本框 */
+.ip-textarea { width: 100%; min-height: 320px; padding: 14px 16px; border: 2px solid #e2e8f0; border-radius: 10px; font-size: 14px; line-height: 1.75; color: #0f172a; background: #f8fafc; resize: vertical; font-family: inherit; transition: border-color 0.2s; }
+.ip-textarea:focus { outline: none; border-color: #2563eb; background: #fff; box-shadow: 0 0 0 3px rgba(37,99,235,0.08); }
+.ip-textarea::placeholder { color: #94a3b8; font-size: 13px; }
+.ip-textarea-sm { min-height: 160px; }
+
+.ip-textarea-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; flex-wrap: wrap; gap: 6px; }
+.ip-footer-left { display: flex; align-items: center; gap: 8px; }
+.ip-char-count { font-size: 12px; color: #94a3b8; }
+.ip-char-count.warn { color: #d97706; font-weight: 600; }
+.ip-char-count.err { color: #dc2626; font-weight: 600; }
+
+.ip-auto-detect-btn { padding: 4px 10px; font-size: 11px; font-weight: 600; background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 5px; color: #64748b; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+.ip-auto-detect-btn:hover:not(:disabled) { background: #eff4ff; border-color: #2563eb; color: #2563eb; }
+.ip-auto-detect-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.ip-auto-success { font-size: 11px; color: #059669; font-weight: 600; }
+.ip-auto-fail { font-size: 11px; color: #94a3b8; }
+
+/* 类型 chips */
+.ip-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+.ip-chip { padding: 6px 14px; font-size: 12px; border: 1.5px solid #e2e8f0; border-radius: 20px; background: #fff; color: #475569; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+.ip-chip:hover { border-color: #2563eb; color: #2563eb; }
+.ip-chip.active { background: #2563eb; border-color: #2563eb; color: #fff; }
+.ip-chip:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* 分析重点 */
+.ip-focus-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+.ip-focus-item { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1.5px solid #e2e8f0; border-radius: 8px; font-size: 13px; color: #475569; cursor: pointer; transition: all 0.15s; user-select: none; }
+.ip-focus-item:hover { border-color: #2563eb; }
+.ip-focus-item.checked { background: #eff4ff; border-color: #2563eb; color: #1d4ed8; font-weight: 600; }
+.ip-focus-item input { accent-color: #2563eb; width: 15px; height: 15px; }
+
+/* 分析模式 */
+.ip-mode-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ip-mode-card { display: flex; flex-direction: column; align-items: flex-start; padding: 12px 14px; border: 1.5px solid #e2e8f0; border-radius: 8px; background: #fff; cursor: pointer; font-family: inherit; text-align: left; transition: all 0.15s; }
+.ip-mode-card:hover { border-color: #2563eb; }
+.ip-mode-card.active { border-color: #2563eb; background: #eff4ff; box-shadow: 0 0 0 1px #2563eb; }
+.ip-mode-name { font-size: 13px; font-weight: 700; color: #0f172a; }
+.ip-mode-desc { font-size: 11px; color: #94a3b8; margin-top: 3px; }
+.ip-mode-card.active .ip-mode-desc { color: #2563eb; }
+.ip-mode-card:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* 按钮 */
+.ip-actions { display: flex; gap: 10px; margin-top: 6px; }
+.ip-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 11px 20px; font-size: 14px; font-weight: 600; border-radius: 8px; cursor: pointer; border: none; font-family: inherit; transition: all 0.15s; }
+.ip-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.ip-btn-primary { background: linear-gradient(135deg, #2563eb, #1d4ed8); color: #fff; flex: 1; box-shadow: 0 2px 8px rgba(37,99,235,0.3); }
+.ip-btn-primary:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(37,99,235,0.4); }
+.ip-btn-primary.loading { pointer-events: none; }
+.ip-btn-secondary { background: #f1f5f9; color: #475569; }
+.ip-btn-secondary:hover:not(:disabled) { background: #e2e8f0; }
+.ip-btn-outline { background: #fff; border: 1.5px solid #e2e8f0; color: #475569; }
+.ip-btn-outline:hover:not(:disabled) { border-color: #2563eb; color: #2563eb; }
+.ip-btn-spinner { width: 15px; height: 15px; border: 2px solid rgba(255,255,255,0.3); border-top-color: #fff; border-radius: 50%; animation: spin 0.6s linear infinite; }
+.ip-back-link { background: none; border: none; color: #2563eb; font-size: 13px; font-weight: 600; cursor: pointer; font-family: inherit; }
+.ip-back-link:hover { text-decoration: underline; }
+
+@keyframes spin { to { transform: rotate(360deg); } }

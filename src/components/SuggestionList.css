@@ -1,0 +1,61 @@
+.sl-list { display: flex; flex-direction: column; gap: 14px; }
+.sl-empty { text-align: center; color: #94a3b8; font-size: 14px; padding: 40px; }
+
+.sl-card {
+  display: flex;
+  gap: 16px;
+  padding: 18px 20px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+}
+
+.sl-num {
+  width: 30px; height: 30px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sl-body { flex: 1; }
+
+.sl-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1e40af;
+  margin-bottom: 6px;
+}
+
+.sl-action {
+  font-size: 13px;
+  color: #1e3a5f;
+  line-height: 1.7;
+}
+
+.sl-effect {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #fff;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #065f46;
+  line-height: 1.6;
+  border-left: 3px solid #10b981;
+}
+
+.sl-effect-tag {
+  display: inline-block;
+  background: #d1fae5;
+  color: #065f46;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-right: 8px;
+}

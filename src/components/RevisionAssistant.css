@@ -1,0 +1,61 @@
+.ra-empty { text-align: center; color: #94a3b8; font-size: 14px; padding: 40px; }
+
+.ra-section { margin-bottom: 24px; }
+
+.ra-section h4 {
+  font-size: 14px; font-weight: 700; color: #0f172a; margin-bottom: 10px;
+  padding-bottom: 6px; border-bottom: 1px solid #f1f5f9;
+}
+
+/* 清单 */
+.ra-check-list { display: flex; flex-direction: column; gap: 6px; }
+
+.ra-check-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;
+  font-size: 13px; color: #334155; cursor: pointer; transition: all 0.15s;
+}
+
+.ra-check-item:hover { background: #eff4ff; }
+
+.ra-check-item.ra-done { opacity: 0.6; text-decoration: line-through; }
+
+.ra-check-item input { accent-color: #2563eb; width: 16px; height: 16px; }
+
+.ra-check-num {
+  width: 22px; height: 22px; background: #2563eb; color: #fff; border-radius: 50%;
+  font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+
+.ra-check-text { flex: 1; }
+
+.ra-check-done-tag {
+  font-size: 10px; font-weight: 700; padding: 2px 8px; background: #d1fae5; color: #059669; border-radius: 8px;
+}
+
+/* 建议行 */
+.ra-suggestion-row {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 6px;
+}
+
+.ra-row-num {
+  width: 22px; height: 22px; background: #7c3aed; color: #fff; border-radius: 50%;
+  font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+
+.ra-row-text { flex: 1; font-size: 13px; color: #334155; }
+
+.ra-draft-box {
+  padding: 14px 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;
+  font-size: 13px; color: #334155; line-height: 1.8; margin-bottom: 8px;
+}
+
+.ra-copy-btn {
+  padding: 5px 12px; font-size: 11px; font-weight: 600;
+  background: #fff; border: 1px solid #e2e8f0; border-radius: 5px; color: #64748b;
+  cursor: pointer; font-family: inherit; transition: all 0.15s;
+}
+
+.ra-copy-btn:hover { border-color: #2563eb; color: #2563eb; }
+.ra-copy-block { margin-top: 4px; }

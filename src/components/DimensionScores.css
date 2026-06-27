@@ -1,0 +1,36 @@
+.ds-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ds-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.ds-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.ds-score {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.ds-track {
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.ds-fill {
+  height: 100%;
+  border-radius: 6px;
+  min-width: 4px;
+  transition: width 1s ease;
+}

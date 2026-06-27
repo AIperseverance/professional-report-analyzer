@@ -1,0 +1,209 @@
+.cr-panel {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  border: 1px solid #e2e8f0;
+  min-height: 720px;
+  display: flex;
+  flex-direction: column;
+}
+
+.cr-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.cr-topbar h3 { font-size: 17px; font-weight: 700; color: #0f172a; }
+
+.cr-demo-badge {
+  font-size: 11px; font-weight: 700; padding: 3px 10px;
+  background: #fffbeb; color: #d97706; border: 1px solid #fcd34d; border-radius: 12px;
+}
+
+/* ===== 评分大卡片 ===== */
+.cr-score-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.cr-score-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 32px;
+  border-radius: 14px;
+  min-width: 130px;
+}
+
+.cr-score-card-before {
+  background: #fef2f2;
+  border: 2px solid #fecaca;
+}
+
+.cr-score-card-after {
+  background: #ecfdf5;
+  border: 2px solid #a7f3d0;
+}
+
+.cr-score-card-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.cr-score-card-val {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.cr-score-card-val small {
+  font-size: 16px;
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+.cr-score-card-before .cr-score-card-val { color: #dc2626; }
+.cr-score-card-after .cr-score-card-val { color: #059669; }
+
+/* 中间箭头 */
+.cr-score-arrow-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.cr-score-arrow-line {
+  width: 2px;
+  height: 16px;
+  background: #e2e8f0;
+}
+
+.cr-score-diff-badge {
+  font-size: 14px;
+  font-weight: 800;
+  padding: 6px 14px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.cr-diff-up {
+  background: #ecfdf5;
+  color: #059669;
+  border: 1.5px solid #a7f3d0;
+}
+
+.cr-diff-down {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1.5px solid #fecaca;
+}
+
+/* ===== 改善总结横幅 ===== */
+.cr-improvement-banner {
+  text-align: center;
+  padding: 16px 24px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.cr-banner-up {
+  background: #f0fdf4;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.cr-banner-down {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+/* ===== 通用区块 ===== */
+.cr-section {
+  margin-top: 20px;
+}
+
+.cr-section h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cr-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cr-list li {
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #334155;
+  line-height: 1.6;
+  border-radius: 8px;
+}
+
+.cr-list-good li {
+  background: #f0fdf4;
+  border-left: 3px solid #10b981;
+}
+
+.cr-list-warn li {
+  background: #fffbeb;
+  border-left: 3px solid #f59e0b;
+}
+
+.cr-list-next li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #eff4ff;
+  border-left: 3px solid #2563eb;
+}
+
+.cr-next-num {
+  width: 22px; height: 22px;
+  background: #2563eb; color: #fff;
+  border-radius: 50%;
+  font-size: 11px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: -1px;
+}
+
+/* ===== 教师 ===== */
+.cr-teacher {
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #fffbeb, #fef3c7);
+  border: 1px solid #fcd34d;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #78350f;
+  line-height: 1.8;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width: 640px) {
+  .cr-panel { padding: 16px; }
+  .cr-score-stage { flex-direction: column; }
+  .cr-score-arrow-block { flex-direction: row; gap: 10px; }
+  .cr-score-arrow-line { width: 16px; height: 2px; }
+  .cr-score-card { padding: 16px 24px; }
+  .cr-score-card-val { font-size: 32px; }
+}

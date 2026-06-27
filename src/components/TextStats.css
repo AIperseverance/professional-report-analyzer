@@ -1,0 +1,27 @@
+.ts-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+}
+
+.ts-title { font-size: 13px; font-weight: 700; color: #0f172a; margin-bottom: 10px; }
+
+.ts-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px; }
+
+.ts-num-item { text-align: center; padding: 8px 4px; background: #fff; border-radius: 6px; border: 1px solid #e2e8f0; }
+.ts-num { display: block; font-size: 20px; font-weight: 800; color: #2563eb; }
+.ts-num-label { font-size: 10px; color: #94a3b8; }
+
+.ts-checks { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.ts-check {
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.ts-ok { background: #ecfdf5; color: #059669; }
+.ts-warn { background: #fef3c7; color: #92400e; }

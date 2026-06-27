@@ -1,0 +1,43 @@
+.fu-wrapper { margin-bottom: 10px; }
+
+.fu-label { font-size: 12px; font-weight: 700; color: #334155; margin-bottom: 6px; }
+
+.fu-dropzone {
+  border: 2px dashed #cbd5e1;
+  border-radius: 10px;
+  padding: 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #f8fafc;
+}
+
+.fu-dropzone.fu-compact { padding: 14px 16px; }
+
+.fu-dropzone:hover { border-color: #2563eb; background: #eff4ff; }
+.fu-dropzone.fu-dragover { border-color: #2563eb; background: #dbeafe; box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+.fu-dropzone.fu-parsing { pointer-events: none; opacity: 0.7; }
+
+.fu-dropzone-icon { font-size: 32px; margin-bottom: 6px; }
+.fu-compact .fu-dropzone-icon { font-size: 24px; margin-bottom: 4px; }
+
+.fu-dropzone-text { font-size: 13px; font-weight: 600; color: #334155; margin-bottom: 4px; }
+.fu-compact .fu-dropzone-text { font-size: 12px; }
+
+.fu-dropzone-hint { font-size: 11px; color: #94a3b8; }
+.fu-compact .fu-dropzone-hint { font-size: 10px; }
+
+.fu-hidden-input { display: none; }
+
+.fu-error {
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  font-size: 12px;
+  color: #991b1b;
+  line-height: 1.6;
+}
+
+.fu-error-icon { margin-right: 6px; }

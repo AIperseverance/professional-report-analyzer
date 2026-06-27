@@ -1,0 +1,83 @@
+.hp-panel {
+  margin-top: 24px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  border: 1px solid #e2e8f0;
+}
+
+.hp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.hp-header h4 { font-size: 14px; font-weight: 700; color: #0f172a; }
+
+.hp-clear-btn {
+  font-size: 11px;
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.hp-clear-btn:hover { color: #dc2626; }
+
+.hp-item {
+  padding: 10px 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.hp-item:hover { border-color: #2563eb; background: #eff4ff; }
+
+.hp-item:last-child { margin-bottom: 0; }
+
+.hp-item-top {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.hp-type { font-size: 12px; font-weight: 600; color: #0f172a; }
+
+.hp-mode { font-size: 11px; color: #94a3b8; }
+
+.hp-score { font-size: 14px; font-weight: 800; margin-left: auto; }
+
+.hp-preview {
+  font-size: 12px;
+  color: #64748b;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hp-item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.hp-time { font-size: 11px; color: #94a3b8; }
+
+.hp-del-btn {
+  font-size: 11px;
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.hp-del-btn:hover { color: #dc2626; }

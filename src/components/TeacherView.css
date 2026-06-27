@@ -1,0 +1,56 @@
+.tv-empty { text-align: center; color: #94a3b8; font-size: 14px; padding: 40px; }
+
+.tv-comment {
+  padding: 20px 24px;
+  background: linear-gradient(135deg, #fffbeb, #fef3c7);
+  border: 1px solid #fcd34d;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.tv-comment-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.tv-avatar { font-size: 28px; }
+
+.tv-comment-header h4 { font-size: 15px; font-weight: 700; color: #78350f; flex: 1; }
+
+.tv-copy-btn {
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  background: #fff;
+  border: 1px solid #fcd34d;
+  border-radius: 5px;
+  color: #92400e;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.tv-copy-btn:hover { background: #fef3c7; }
+
+.tv-comment p { font-size: 14px; color: #78350f; line-height: 1.75; }
+
+.tv-checklist h4 { font-size: 15px; font-weight: 700; color: #0f172a; margin-bottom: 12px; }
+
+.tv-check-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: #334155;
+  cursor: pointer;
+}
+
+.tv-check-item:hover { background: #eff4ff; }
+
+.tv-check-item input { accent-color: #2563eb; width: 17px; height: 17px; flex-shrink: 0; }

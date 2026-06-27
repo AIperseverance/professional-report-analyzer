@@ -1,0 +1,33 @@
+.di-card {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+
+.di-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.di-icon { font-size: 16px; }
+.di-filename { font-size: 13px; font-weight: 700; color: #0f172a; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.di-clear-btn { background: none; border: none; color: #94a3b8; cursor: pointer; font-size: 14px; padding: 2px 4px; }
+.di-clear-btn:hover { color: #dc2626; }
+
+.di-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.di-meta-item { font-size: 11px; color: #64748b; }
+.di-meta-dot { color: #cbd5e1; font-size: 11px; }
+
+.di-truncated {
+  margin-top: 8px;
+  padding: 6px 10px;
+  background: #fffbeb;
+  border: 1px solid #fcd34d;
+  border-radius: 6px;
+  font-size: 11px;
+  color: #92400e;
+}
